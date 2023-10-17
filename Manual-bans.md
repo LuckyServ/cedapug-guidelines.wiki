@@ -8,7 +8,7 @@ Guilty of cheating through manual review of a demo.
 
 # Crime
 
-Using the platform to commit a crime (ex: doxxing).
+Using the platform to commit a crime (ex: doxxing). Crimes committed off platform is out of scope and definitely not our problem to solve.
 
 # Attack on the platform
 
