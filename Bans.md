@@ -1,28 +1,38 @@
+# Automated
+
+[Robocop](https://cedapug.com/robocop) is our automated system for issuing temporary bans on players who objectively disrupted a game. Those bans should never be undone under any circumstances (except by me, the owner).
+
+Sometimes a player will disrupt a game for reasons that are out of his control (internet outage, etc). You may be tempted to give them a break and issue an unban, but it is infeasible to do this equally for everyone. On top of that, it opens the door for abuse / lying to get out of a temporary ban. It is less work and more fair to leave robocop bans untouched.
+
+I have personally undone robocop bans on a few occasions, but those were done on multiple players under special circumstances like a steam maintenance or game update.
+
+# Manual
+
 Manual bans should be kept to an absolute minimum. Most if not all manual bans should be permanent bans. Permanent bans are to be issued only on the offending account; no other accounts even if they are linked or found to be related. Cedapug will prevent an account from playing if a directly linked account is currently banned.
 
 Do not ever get involved in player drama and quarrels. Do not take sides and do not bother looking at reports of a dispute between players unless it relates to one of the 4 cases below.
 
 There are 4 cases where a manual ban is valid.
 
-# Cheating
+## Cheating
 
 Guilty of cheating through manual review of a demo. 
 
 - Cheating committed off platform is out of scope and definitely not our problem to solve.
 
-# Crime
+## Crime
 
 Using the platform to commit a crime (ex: doxxing). 
 
 - Crimes committed off platform is out of scope and definitely not our problem to solve.
 
-# Attack on the platform
+## Attack on the platform
 
 DOS, Automated spam, hacking attemps, etc. 
 
 - Attacks committed off platform is out of scope and definitely not our problem to solve.
 
-# Intentional and directed misbehavior while you are playing
+## Intentional and directed misbehavior while you are playing
 
 Intentionally harassing you or griefing a pug to get a reaction out of you while you are playing. You can issue a **temporary** ban on that player. To avoid these situations I recommend you use an unknown smurf if you want to play alone and unbothered.
 
