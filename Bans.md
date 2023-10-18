@@ -6,6 +6,10 @@ Sometimes a player will disrupt a game for reasons that are out of his control (
 
 I have personally undone robocop bans on a few occasions, but those were done on multiple players under special circumstances like a steam maintenance or game update.
 
+# Report
+
+Community self-moderation is a double-edged sword. On one hand, it creates less work for us and gives players the ability to help better their own experience. On the other, it opens the door for false reports and abuse. No magic solution here, but this makes it so we almost never have to issue manual temporary bans.
+
 # Manual
 
 Manual bans should be kept to an absolute minimum. Most if not all manual bans should be permanent bans. Permanent bans are to be issued only on the offending account; no other accounts even if they are linked or found to be related. Cedapug will prevent an account from playing if a directly linked account is currently banned. 
