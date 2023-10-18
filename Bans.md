@@ -14,7 +14,7 @@ There are 4 cases where a manual ban is valid.
 
 ## Cheating
 
-Guilty of cheating through manual review of a demo. 
+Guilty of cheating through manual review of a demo. Include in the ban reason a permanent link to a video recording of a cedapug demo with smoking gun evidence of cheating. Server side anti-cheat detections and cheating bans from other groups are not valid reasons to issue a ban.
 
 - Cheating committed off platform is out of scope and definitely not our problem to solve.
 
