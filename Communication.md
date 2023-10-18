@@ -5,3 +5,7 @@ You should keep communication between you and players as positive or neutral as 
 # Action vs Words
 
 Avoid threats and warnings when a player is misbehaving, prefer action.
+
+# Drama
+
+Do not ever get involved in player drama and quarrels. Do not take sides and do not bother looking at reports of a dispute between players unless it relates to one of the 4 cases below. I've often seen admins get involved and take sides without getting the full context of what happened, and unfair bans happen, people feel wronged and angry, things escalate. Avoid and ignore requests to get involved. This is not a kindergarten, players can and have the means solve their own quarrels.
