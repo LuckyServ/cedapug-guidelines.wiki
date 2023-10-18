@@ -8,7 +8,9 @@ I have personally undone robocop bans on a few occasions, but those were done on
 
 # Manual
 
-Manual bans should be kept to an absolute minimum. Most if not all manual bans should be permanent bans. Permanent bans are to be issued only on the offending account; no other accounts even if they are linked or found to be related. Cedapug will prevent an account from playing if a directly linked account is currently banned.
+Manual bans should be kept to an absolute minimum. Most if not all manual bans should be permanent bans. Permanent bans are to be issued only on the offending account; no other accounts even if they are linked or found to be related. Cedapug will prevent an account from playing if a directly linked account is currently banned. 
+
+Do not hunt down player smurfs. Issue the ban on the offending account and move on. The ultimate goal is not to punish the player, it is to stop the bad behavior. If the player comes back on a different account and stops the behavior, then mission accomplished.
 
 There are 4 cases where a manual ban is valid.
 
