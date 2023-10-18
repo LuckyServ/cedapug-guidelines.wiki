@@ -6,9 +6,9 @@ Sometimes a player will disrupt a game for reasons that are out of his control (
 
 I have personally undone robocop bans on a few occasions, but those were done on multiple players under special circumstances like a steam maintenance or game update.
 
-# Report
+## Report
 
-Community self-moderation is a double-edged sword. On one hand, it creates less work for us and gives players the ability to help better their own experience. On the other, it opens the door for false reports and abuse. No magic solution here, but this makes it so we almost never have to issue manual temporary bans.
+Robocop issues a ban on a player once he's received enough reports. Community self-moderation is a double-edged sword. On one hand, it creates less work for us and gives players the ability to help better their own experience. On the other, it opens the door for false reports and abuse. No magic solution here, but this makes it so we almost never have to issue manual temporary bans.
 
 # Manual
 
