@@ -10,8 +10,6 @@ I have personally undone robocop bans on a few occasions, but those were done on
 
 Manual bans should be kept to an absolute minimum. Most if not all manual bans should be permanent bans. Permanent bans are to be issued only on the offending account; no other accounts even if they are linked or found to be related. Cedapug will prevent an account from playing if a directly linked account is currently banned.
 
-Do not ever get involved in player drama and quarrels. Do not take sides and do not bother looking at reports of a dispute between players unless it relates to one of the 4 cases below. I've often seen admins get involved and take sides without getting the full context of what happened, and unfair bans happen, people feel wronged and angry, things escalate. Avoid and ignore requests to get involved. This is not a kindergarten, players can and have the means solve their own quarrels.
-
 There are 4 cases where a manual ban is valid.
 
 ## Cheating
