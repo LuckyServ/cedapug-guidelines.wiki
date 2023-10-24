@@ -50,4 +50,4 @@ Intentionally harassing you or griefing a pug to get a reaction out of you while
 
 Acts of premeditated malice to harm the experience of players on the platform. Extreme cases like unprompted and completely unjustified griefing of games. 
 
-Cases where this does not apply is when you can find a reasonable explanation for why someone would act out this way. For example, if a player friendly fires a teamate as a result of getting called bad or being harassed in voice chat, it is not considered _unprompted and completely unjustified_.
+- Cases where this does not apply is when you can find a reasonable explanation for why someone would act out this way. For example, if a player friendly fires a teamate as a result of getting called bad or being harassed in voice chat, it is not considered _unprompted and completely unjustified_.
