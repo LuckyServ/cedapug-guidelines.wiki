@@ -16,7 +16,7 @@ Manual bans should be kept to an absolute minimum. Most if not all manual bans s
 
 Do not hunt down player smurfs. Issue the ban on the offending account and move on. The ultimate goal is not to punish the player, it is to stop the bad behavior. If the player comes back on a different account and stops the behavior, then mission accomplished.
 
-There are 4 cases where a manual ban is valid.
+There are 5 cases where a manual ban is valid.
 
 ## Cheating
 
@@ -45,3 +45,9 @@ DOS, Automated spam, hacking attemps, etc.
 Intentionally harassing you or griefing a pug to get a reaction out of you while you are playing. You can issue a **temporary** ban on that player. To avoid these situations I recommend you use an unknown smurf if you want to play alone and unbothered.
 
 - If a player is harassing you off platform you are in the right to issue a permanent ban on cedapug.
+
+## Extreme malicious behavior
+
+Acts of premeditated malice to harm the experience of players on the platform. Extreme cases like unprompted and completely unjustified griefing of games. 
+
+Cases where this does not apply is when you can find a reasonable explanation for why someone would act out this way. For example, if a player friendly fires a teamate as a result of getting called bad or being harassed in voice chat, it is not considered _unprompted and completely unjustified_.
